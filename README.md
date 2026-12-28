@@ -41,6 +41,9 @@ The idea should be designed together with blind users, so it solves their real n
 * Support for smart glasses.
 * I would need help from blind users, app developers and AI engineers.
 
+## Demo
+A small Python demo (demo.py) shows the voice message idea. It is not real AI. It only shows what the app would say.
+
 ## Acknowledgments
 * Inspired by the Building AI course by Reaktor and the University of Helsinki.
 * Project image created with an AI image tool.
