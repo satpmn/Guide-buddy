@@ -1,2 +1,36 @@
-# Guide-buddy
-AI guide for blind people: walking, buses and trains.
+# Guide Buddy
+
+## Summary
+Guide Buddy is a phone app idea that helps blind and low-vision people walk outside and use buses and trains. It uses the phone camera and AI to see the way, and it guides the person with voice and vibration.
+
+## Background
+Walking in the street and using public transport is hard and risky without sight. It is difficult to find the right bus or train, the door, and a free seat.
+This problem affects many blind people in every city, every day.
+Good guidance gives them more independence and safety.
+My motivation: [write one or two sentences in your own words].
+
+## Data and AI techniques
+- Machine vision (convolutional neural networks) to detect obstacles, steps, crossings, bus numbers and train doors from the camera.
+- Speech recognition and speech output, so the person talks to the app and hears answers.
+- Map and public transport timetable data for routes and arrival times.
+- Training data: photos of streets, bus stops, buses and train platforms in different weather and light. Good, varied data is the most important part.
+
+## How is it used
+The app is used by blind and low-vision people, on the street and at bus stops and stations.
+Other people are affected too: bus drivers, station staff, people nearby and family members.
+The idea should be designed together with blind users, so it solves their real needs.
+
+## Challenges
+- The app does not replace a white cane or a guide dog. It is an extra help, not the only safety tool.
+- Mistakes can be dangerous, so it must be tested very carefully.
+- Weak internet, crowds, noise and bad light can lower accuracy.
+- Privacy: the camera records people in public places.
+
+## What next
+- Guidance inside stations and malls.
+- More languages.
+- Live connection to bus and train systems.
+- Support for smart glasses.
+
+## Acknowledgments
+Inspired by the Building AI course by the University of Helsinki and MinnaLearn.
