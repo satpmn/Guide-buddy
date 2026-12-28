@@ -43,4 +43,5 @@ The idea should be designed together with blind users, so it solves their real n
 
 ## Acknowledgments
 * Inspired by the Building AI course by Reaktor and the University of Helsinki.
+* Project image created with an AI image tool.
   
