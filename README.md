@@ -1,6 +1,9 @@
+
 # Guide Buddy
 
 Building AI course project
+
+![Guide Buddy: a blind man walking with a talking phone](/Guide-Buddy-image.png)
 
 ## Summary
 Guide Buddy is a phone app idea that helps blind and low-vision people walk outside and use buses and trains. It uses the phone camera and AI to see the way, and it guides the person with voice and vibration.
@@ -12,7 +15,7 @@ Walking in the street and using public transport is hard and risky without sight
 * Crossing streets and avoiding obstacles
 
 This problem affects many blind people in every city, every day. Good guidance gives them more independence and safety.
-My motivation: [write one or two sentences in your own words].
+My motivation: I think technology should help people who find daily travel hard, and blind people need it most.
 
 ## How is it used?
 The app is used by blind and low-vision people, on the street and at bus stops and stations. The person speaks to the app and hears the answers by voice, with vibration alerts for danger.
